@@ -158,17 +158,21 @@ After creating the configuration, place it in the ziggogo-epg application locati
 
 ## Acknowledgments
 
-ZiggoGo EPG was created by [Jeroen Bogers](https://github.com/jbogers); this fork builds on his original work.
+ZiggoGo EPG was created by [Jeroen Bogers](https://github.com/jbogers). This fork builds on his original work: thank you,
+Jeroen!
+
+Also thanks to [BertusG](https://github.com/BertusG) for the ideas behind the programme poster images, the Dutch-to-DVB
+genre mapping and the scheduled database vacuum (first proposed in
+[PR #9](https://github.com/jbogers/ziggogo-epg/pull/9)).
+
+### Acknowledgments by the original author
 
 Inspiration for the script has been taken from https://github.com/beralt/horepg. While all code is new, some operational ideas
 (like automatic channel matching with TvHeaded) came from this project.
 
 Thank you [Beralt](https://github.com/beralt) for your hard work on [horepg](https://github.com/beralt/horepg)!
 
-Also thanks to:
-- [ldymek](https://github.com/ldymek) for providing the configuration information for `upc-pl`.
-- [BertusG](https://github.com/BertusG) for the ideas behind the programme poster images, the Dutch-to-DVB genre mapping and
-  the scheduled database vacuum (first proposed in [PR #9](https://github.com/jbogers/ziggogo-epg/pull/9)).
+Also thanks to [ldymek](https://github.com/ldymek) for providing the configuration information for `upc-pl`.
 
 ## TODO's
 
