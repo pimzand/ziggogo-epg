@@ -238,7 +238,7 @@ class XMLTVWriter:
                 "source-info-url": "https://www.ziggogo.tv",
                 "source-info-name": "ZiggoGo",
                 "generator-info-name": "ZiggoGo EPG",
-                "generator-info-url": "https://github.com/jbogers/ziggogo-epg",
+                "generator-info-url": "https://github.com/pimzand/ziggogo-epg",
             },
         )
 

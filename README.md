@@ -3,6 +3,11 @@
 This script grabs EPG data from the ZiggoGo TV service and formats it into XMLTV format. This script is designed for use with
 TVHeadend, but can also be used in standalone mode.
 
+> **Maintained fork.** This repository continues [jbogers/ziggogo-epg](https://github.com/jbogers/ziggogo-epg), which has not
+> received changes since early 2023. It works with the current Ziggo NL API endpoints again and adds programme posters, DVB
+> genre mapping, tighter TVHeadend integration and a number of fixes. Bug reports and pull requests are welcome in the
+> [issue tracker of this fork](https://github.com/pimzand/ziggogo-epg/issues).
+
 ZiggoGo EPG optimizes grabbing on TV information by using a cache database (implemented using SQLite). By reusing this cache
 between runs, the amount of data downloading is severely reduced. This has 2 main advantages. First of all, grabbing is a lot
 faster (except for the initial run, obviously) as a lot less requests to the Ziggo server need to be made. Secondly, because a
@@ -31,8 +36,10 @@ as the input file.
 ## Requirements
 
 Python 3.6+ is required to run this script. In addition, some external Pyton packages are used. These are listed in the
-`requirements.txt` file. You can easily install these packages using the following command:
+`requirements.txt` file. You can easily get the script and install these packages using the following commands:
 ```shell
+git clone https://github.com/pimzand/ziggogo-epg.git
+cd ziggogo-epg
 pip install -r requirements.txt
 ```
 
@@ -150,6 +157,8 @@ After creating the configuration, place it in the ziggogo-epg application locati
 `upc-pl.yml`, you would call `ziggogoepg.py` with the option `-s upc-pl`).
 
 ## Acknowledgments
+
+ZiggoGo EPG was created by [Jeroen Bogers](https://github.com/jbogers); this fork builds on his original work.
 
 Inspiration for the script has been taken from https://github.com/beralt/horepg. While all code is new, some operational ideas
 (like automatic channel matching with TvHeaded) came from this project.
